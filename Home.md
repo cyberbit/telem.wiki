@@ -1,1 +1,1 @@
-## Please visit [telem.cc](https://telem.cc) for API documentation and usage!
+## Please visit [telem.cyberbit.dev](https://telem.cyberbit.dev) for API documentation and usage!
